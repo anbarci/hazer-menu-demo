@@ -200,7 +200,7 @@
     $('.c-numara', dlg).addEventListener('submit', function (e) {
       e.preventDefault();
       var d = girdi.value.replace(/\D/g, '').replace(/^90(?=5\d{9}$)/, '').replace(/^0(?=5\d{9}$)/, '');
-      if (!/^5\d{9}$/.test(d)) return uyar('Numara 05 ile başlayan 11 haneli olmalı, ör. 0532 123 45 67.');
+      if (!/^5\d{9}$/.test(d)) return uyar('Numara 05 ile başlayan 11 haneli olmalı, ör. 0555 000 00 00.');
       // işletme bildirim onayını zorunlu yaptıysa onaysız çevrilmez
       var zorunlu = izinKutu && izinKutu.dataset.zorunlu === '1';
       if (zorunlu && !izinG.checked) return uyar('Çarkı çevirmek için bildirim kutusunu işaretle.');
